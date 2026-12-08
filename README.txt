@@ -1,4 +1,6 @@
-This is my Fullstack course final project. Project structure was taken from Folden has a lot of different настроек, done the frontend structurewith command  npx create-next-app@latest frontend and changed.
+This is my Fullstack course final project. 
+The project´s structure was created using the command npx create-next-app@latest frontend
+and the initial configuration was completed and adjusted as needed.
 
 JustNotes
 
@@ -19,3 +21,41 @@ frontend
     package.json
     
 README.txt
+
+JustNotes Development Plan
+
+Project Setup:
+- Set up of Next.js and React
+- Creation of the Home, Login, and Register pages
+- Installing the Supabase libraries
+- Creation of client.js, server.js and proxy.js
+- Set up the notes table and Row Level Security(RLS) in Supabase
+
+Backend Configuration
+- Add schema.sql (includes SQL code for database)
+- Connecting to Supabase
+
+User Authentication
+- Implement user registration
+- Implement Login
+- Implement Logout
+
+Dashboard
+- Display of notes
+- Add welcome message
+- Add button to create new notes
+
+CRUD
+- Create a note operation
+- Read operation
+- Update operation
+- Delete operation
+
+Styling
+- Design the user interface
+- Add success and error messages to provide feedback to users
+
+Test
+- Testing user registration and authentication
+- Test all CRUD operations
+- Deploy the application
